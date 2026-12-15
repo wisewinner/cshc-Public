@@ -1,0 +1,3 @@
+pywebview>=6.2,<7
+google-auth-oauthlib>=1.2
+winotify>=1.1
